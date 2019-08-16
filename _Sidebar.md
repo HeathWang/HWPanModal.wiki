@@ -1,1 +1,1 @@
-* [How to Install?](https://github.com/HeathWang/HWPanModal/wiki/How-to-Installation？)
+1.  [How to Install?](https://github.com/HeathWang/HWPanModal/wiki/How-to-Installation？)
